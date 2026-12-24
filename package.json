@@ -4,7 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "client": "npm run dev --prefix client",
+    "server": "npm run dev --prefix server",
+    "dev": "concurrently \"npm run client\" \"npm run server\""
   },
   "repository": {
     "type": "git",
@@ -17,5 +19,8 @@
   "bugs": {
     "url": "https://github.com/czenge25/side-quest-app/issues"
   },
-  "homepage": "https://github.com/czenge25/side-quest-app#readme"
+  "homepage": "https://github.com/czenge25/side-quest-app#readme",
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
 }

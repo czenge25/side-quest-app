@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom"
+import { NavLink } from "react-router-dom"
 
 const navigationLinks = [
   { path: "/", label: "Home" },
@@ -15,9 +15,9 @@ function Sidebar() {
         <aside className="sidebar">
             <nav className="sidebar-nav">
                 {navigationLinks.map((link) => (
-                    <Link key={link.path} to={link.path}>
+                    <NavLink key={link.path} to={link.path} end={link.path === "/"}>
                         {link.label}
-                    </Link>
+                    </NavLink>
                 ))}
             </nav>
         </aside>

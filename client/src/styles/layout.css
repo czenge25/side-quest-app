@@ -5,9 +5,24 @@
 .navbar {
     display: flex;
     align-items: center;
-    height: var(--navbar-height);
-    padding: 0 var(--space-lg);
+    justify-content: space-between;
+    gap: var(--space-md);
+    min-height: var(--navbar-height);
+    flex-wrap: wrap;
+    padding: var(--space-md) var(--space-lg);
     border-bottom: 1px solid var(--color-border);
+}
+
+.navbar-links {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+}
+
+.navbar form {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
 }
 
 .layout-container {

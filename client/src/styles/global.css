@@ -67,3 +67,10 @@ ol {
 #root {
     min-height: 100vh;
 }
+
+nav {
+    display: flex;
+    gap: var(--space-md);
+    padding: var(--space-md);
+    flex-wrap: wrap;
+}
